@@ -14,6 +14,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    environment: Prod # holds the OVH_SFTP_* secrets
     timeout-minutes: 10
     env:
       SFTP_HOST: ftp.cluster129.hosting.ovh.net
