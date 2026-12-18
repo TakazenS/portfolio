@@ -55,7 +55,7 @@ export const Navbar = () => {
           {/* Title - Centered on mobile, left on desktop */}
           <div className="flex-1 md:flex-initial text-center md:text-left md:w-auto lg:w-1/5">
             <a href="#" className="text-primary-500 font-black text-xl md:text-2xl tracking-tighter whitespace-nowrap">
-              Mon Portfolio
+              Portfolio
             </a>
           </div>
           

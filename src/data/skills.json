@@ -1,16 +1,28 @@
 {
   "skills": [
     {
+      "name": "TypeScript",
+      "icon": "BiLogoTypescript",
+      "color": "text-blue-600",
+      "abstract": "TypeScript est une extension de JavaScript qui ajoute un système de typage pour rendre le code plus sûr et plus structuré."
+    },
+    {
       "name": "React",
       "icon": "BiLogoReact",
       "color": "text-blue-400",
       "abstract": "React est une bibliothèque JavaScript qui permet de créer des interfaces utilisateur dynamiques pour le web."
     },
     {
-      "name": "TypeScript",
-      "icon": "BiLogoTypescript",
-      "color": "text-blue-600",
-      "abstract": "TypeScript est une extension de JavaScript qui ajoute un système de typage pour rendre le code plus sûr et plus structuré."
+      "name": "Next.js",
+      "icon": "RiNextjsFill",
+      "color": "text-blue-400",
+      "abstract": "Next.js est un framework React qui facilite le développement d’applications web en fournissant une structure et des outils prêts à l’emploi."
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "BiLogoPostgresql",
+      "color": "text-slate-400",
+      "abstract": "PostgreSQL est un système de gestion de base de données (SGBD) relationnelle."
     },
     {
       "name": "JavaScript",
@@ -23,18 +35,6 @@
       "icon": "BiLogoGit",
       "color": "text-orange-600",
       "abstract": "Git est un système de gestion de versions qui permet de suivre les modifications d’un projet et de collaborer sur le code."
-    },
-    {
-      "name": "SQL",
-      "icon": "FaDatabase",
-      "color": "text-slate-400",
-      "abstract": "SQL est un langage utilisé pour créer, modifier et interroger des bases de données."
-    },
-    {
-      "name": "Laravel",
-      "icon": "FaLaravel",
-      "color": "text-red-500",
-      "abstract": "Laravel est un framework PHP qui facilite le développement d’applications web en fournissant une structure et des outils prêts à l’emploi."
     }
   ],
   "softSkills": ["Autonomie", "Adaptabilité", "Esprit d’analyse", "Communication", "Esprit d’équipe"]

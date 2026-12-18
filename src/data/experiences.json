@@ -27,7 +27,7 @@
     "title": "BTS SIO option SLAM",
     "company": "Lycée Algoud Laffemas, Valence",
     "date": "Septembre 2024 - Juin 2026",
-    "description": "Formation orientée développement d’applications et programmation. Acquisition de compétences en conception de bases de données, développement web et logiciel, ainsi qu’en gestion de projets informatiques.",
+    "description": "Formation orientée développement d’applications Web et Java et programmation. Acquisition de compétences en conception de bases de données, développement web et logiciel, ainsi qu’en gestion de projets informatiques.",
     "icon": "FaGrad",
     "type": "edu"
   },
@@ -44,6 +44,22 @@
     "company": "ESRF, Grenoble",
     "date": "Janvier 2026 - Février 2026",
     "description": "Stage de 6 semaines en entreprise. Participation au développement du portail web <a href=\"https://paleo.esrf.fr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary-500 hover:underline\">Paleo</a>. Travail sur l’intégration et l’amélioration d’un viewer 3D ainsi que sur différentes fonctionnalités du site. Collaboration dans un environnement de projet réel.",
+    "icon": "FaWork",
+    "type": "work"
+  },
+  {
+    "title": "Bachelor Concepteur Développeur d’Applications (alternance)",
+    "company": "Campus CESI Grenoble",
+    "date": "Octobre 2026 - Octobre 2027",
+    "description": "La formation porte principalement sur la conception d'applications et la programmation orientée objet. Acquisition de compétences en conception de bases de données, développement web et logiciel, ainsi qu’en gestion de projets informatiques.",
+    "icon": "FaGrad",
+    "type": "edu"
+  },
+  {
+    "title": "Alternance à l’ESRF (synchtontron de Grenoble)",
+    "company": "ESRF, Grenoble",
+    "date": "Octobre 2026 - Octobre 2027",
+    "description": "Alternance de 12 mois dans le cadre de ma formation en Bachelor Concepteur Développeur d’Applications. Participation au développement du Data Portal (outil de collecte de données pour les scientifiques) ainsi que sur les portails Web publics. Collaboration dans un environnement de projet réel.",
     "icon": "FaWork",
     "type": "work"
   }

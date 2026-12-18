@@ -20,7 +20,7 @@ function App() {
 
       <footer className="py-12 text-center border-t border-slate-200 dark:border-white/10">
         <p className="text-slate-500 font-medium flex items-center justify-center gap-2">
-          © Loris Moine {new Date().getFullYear()} — Mon Portfolio —
+          © Loris Moine {new Date().getFullYear()} - Portfolio -
           <a 
             href="https://github.com/TakazenS" 
             target="_blank" 

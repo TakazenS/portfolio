@@ -13,7 +13,9 @@ export const Hero = () => {
             Loris Moine
           </h1>
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">
-            Etudiant en seconde année de BTS Services Informatiques aux Organisations (SIO) au lycée Algoud Laffemas à Valence. Je suis passionné par l'informatique depuis tout jeune et souhaite aujourd'hui mettre en pratique ce que j'ai pu apprendre au cours de ma formation.
+            Etudiant dans un Bachelor de 3ème année en alternance à l'ESRF, en tant que Concepteur Développeur d'Application (CDA) à CESI Grenoble.
+            Je suis passionné par l'informatique depuis tout jeune et souhaite aujourd'hui mettre en pratique ce que j'ai pu apprendre en formation ainsi
+            que ce que je continue à apprendre aujourd'hui.
           </p>
           <div className="pt-4">
             <a

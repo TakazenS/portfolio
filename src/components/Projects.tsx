@@ -15,7 +15,7 @@ export const Projects = () => {
               Mes <span className="text-primary-500 underline decoration-primary-200">Projets</span>
             </h2>
             <p className="text-slate-500 max-w-lg italic">
-              Projets réalisés au cours des deux dernières années, à la fois dans un cadre scolaire et personnel. Ces projets mon beaucoup aidé à apprendre.
+              Projets réalisés au cours des 3 dernières années, à la fois dans un cadre scolaire, personnel et professionnel. Ces projets m'ont beaucoup aidé à apprendre en autonomie.
             </p>
           </div>
           <a

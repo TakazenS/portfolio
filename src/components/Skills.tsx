@@ -1,5 +1,6 @@
-import { FaCode, FaLanguage, FaDatabase, FaLaravel, FaBrain } from 'react-icons/fa';
-import { BiLogoReact, BiLogoTypescript, BiLogoJavascript, BiLogoGit } from 'react-icons/bi';
+import { FaCode, FaLanguage, FaBrain } from 'react-icons/fa';
+import { BiLogoReact, BiLogoTypescript, BiLogoJavascript, BiLogoGit, BiLogoPostgresql } from 'react-icons/bi';
+import { RiNextjsFill } from "react-icons/ri";
 
 import skillsData from '../data/skills.json';
 import { type JSX } from "react";
@@ -9,8 +10,8 @@ const skillIcons: Record<string, JSX.Element> = {
   BiLogoTypescript: <BiLogoTypescript className="text-blue-600" size={40} />,
   BiLogoJavascript: <BiLogoJavascript className="text-yellow-400" size={40} />,
   BiLogoGit: <BiLogoGit className="text-orange-600" size={40} />,
-  FaDatabase: <FaDatabase className="text-slate-400" />,
-  FaLaravel: <FaLaravel className="text-red-500" />,
+  BiLogoPostgresql: <BiLogoPostgresql className="text-slate-400" size={40} />,
+  RiNextjsFill: <RiNextjsFill className="text-blue-400" size={40} />,
 };
 
 const skills = skillsData.skills.map(skill => ({
@@ -30,7 +31,7 @@ export const Skills = () => {
             Mes <span className="text-primary-500 underline decoration-primary-200 decoration">Compétences</span>
           </h2>
           <p className="text-slate-500 max-w-xl mx-auto italic px-4">
-            Compétences acquises au cours de ma formation ainsi que mes différentes experiences professionelles.
+            Compétences acquises au cours de mes formations ainsi que mes différentes experiences personnelles et professionelles.
           </p>
         </div>
 

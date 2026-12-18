@@ -1,9 +1,10 @@
 [
   {
-    "name": "Le Cercle",
-    "description": "Le Cercle : application de bureau de messagerie privée auto-hébergée, façon Discord. Chacun héberge son serveur avec son propre code d'accès. Développée en Rust et React/TypeScript (Tauri), base de données PostgreSQL. Open source et sécurisé !",
-    "github": "https://github.com/TakazenS/Le-Cercle",
-    "tags": ["Rust", "React", "TypeScript", "Tauri"]
+    "name": "Data Portal",
+    "description": "Interface utilisateur pour la visualisation et l'analyse de données scientifiques. C'est un projet déjà existant et fonctionnel, sur lequel je travaille actuellement pour améliorer l'expérience utilisateur et ajouter de nouvelles fonctionnalités, dans le cadre de mon alternance à l'ESRF.",
+    "github": "https://gitlab.esrf.fr/icat/data-portal",
+    "demoUrl": "https://data.esrf.fr/",
+    "tags": ["React", "TypeScript", "Vite", "Bootstrap"]
   },
   {
     "name": "Domain Portals",
@@ -18,12 +19,6 @@
     "github": "https://github.com/TakazenS/instalock-roulette",
     "demoUrl": "https://instalock-roulette.com",
     "tags": ["React", "TypeScript", "Vite"]
-  },
-  {
-    "name": "Aut'Occasion",
-    "description": "Site fictif de vente de voitures d’occasion entre particuliers. Premier projet en collaboration, réalisé durant ma formation dans le cadre des cours d’atelier professionnels. Découverte de Git et de nombreux outils back-end",
-    "github": "https://github.com/TakazenS/AutoOcasion",
-    "tags": ["PHP", "JavaScript", "Node.js", "Express"]
   },
   {
     "name": "VEM",
