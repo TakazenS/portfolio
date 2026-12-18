@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css" />
+    <title>Mentions légales | Loris Moine</title>
+    <script>
+      // Same rule as ThemeToggle: stored choice first, then the system preference.
+      const theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+    </script>
+  </head>
+  <body class="font-poppins min-h-screen bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text">
+    <main class="max-w-3xl mx-auto px-4 md:px-8 py-12 space-y-10 leading-relaxed">
+      <header class="space-y-6">
+        <a href="/" class="font-medium text-primary-700 dark:text-primary-400 hover:underline">← Retour au portfolio</a>
+        <h1 class="text-3xl md:text-4xl font-black tracking-tight">Mentions légales</h1>
+      </header>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Éditeur du site</h2>
+        <ul class="space-y-1">
+          <li>Éditeur et directeur de la publication : Loris MOINE</li>
+          <li>Email : moine.loris420@gmail.com</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Hébergeur</h2>
+        <address class="not-italic">
+          OVH SAS<br />
+          2 rue Kellermann<br />
+          59100 Roubaix, France
+        </address>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Propriété intellectuelle</h2>
+        <p>
+          Sauf mention contraire, le contenu et le code de ce site sont la propriété de Loris MOINE. Tous droits
+          réservés : toute reproduction ou réutilisation sans autorisation écrite préalable est interdite, hors
+          exceptions prévues par la loi. Les marques, logos et projets de tiers restent la propriété de leurs
+          titulaires.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Données personnelles</h2>
+        <p>
+          Ce site n'a ni formulaire, ni compte utilisateur, ni outil de mesure d'audience, et ne dépose aucun cookie.
+          Les seuls traitements liés à votre visite sont les suivants :
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>
+            <strong>Préférence d'affichage.</strong> Le thème clair ou sombre est enregistré dans le stockage local de
+            votre navigateur. Cette information reste sur votre appareil et vous pouvez l'effacer depuis les réglages du
+            navigateur.
+          </li>
+          <li>
+            <strong>Journaux techniques.</strong> Comme tout hébergeur, OVH peut enregistrer les requêtes reçues, dont
+            votre adresse IP, pour assurer le fonctionnement et la sécurité du service (intérêt légitime).
+          </li>
+          <li>
+            <strong>Google Fonts.</strong> La police du site est chargée depuis les serveurs de Google, qui reçoivent
+            alors votre adresse IP et des informations sur votre navigateur. Voir la
+            <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener noreferrer" class="text-primary-700 dark:text-primary-400 underline">politique de confidentialité de Google</a>.
+          </li>
+        </ul>
+        <p>
+          Vous pouvez demander l'accès à vos données, leur rectification ou leur effacement, ou vous opposer à leur
+          traitement, en écrivant à l'adresse email ci-dessus. Vous pouvez aussi adresser une réclamation à la
+          <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener noreferrer" class="text-primary-700 dark:text-primary-400 underline">CNIL</a>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

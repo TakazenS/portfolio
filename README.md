@@ -71,3 +71,7 @@ export default defineConfig([
   },
 ])
 ```
+
+## License
+
+Copyright (c) 2026 Loris Moine. All rights reserved. See [LICENSE](LICENSE).

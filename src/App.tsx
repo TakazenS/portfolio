@@ -31,6 +31,9 @@ function App() {
             GitHub
           </a>
         </p>
+        <a href="/mentions-legales/" className="mt-3 inline-block text-sm text-slate-500 hover:text-primary-500 transition-colors">
+          Mentions légales
+        </a>
       </footer>
     </div>
   );
