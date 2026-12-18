@@ -1,0 +1,57 @@
+name: Deploy portfolio
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SFTP_HOST: ftp.cluster129.hosting.ovh.net
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.3.10
+
+      - run: bun install --frozen-lockfile
+      - run: bun run build
+
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      # SFTP only: OVH's FTP server has no TLS, it would send the password in clear text.
+      - name: Upload to OVH
+        env:
+          SFTP_USER: ${{ secrets.OVH_SFTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.OVH_SFTP_PASSWORD }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "$SFTP_HOST ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPHzGPnvg+XUpaMELjQ4AIj/6pkjvvHYCUxDVpcdaC8T" >> ~/.ssh/known_hosts
+          # New assets first, then index.html, then stale assets are removed.
+          # --delete is limited to assets/ so nothing else in www/ is ever erased.
+          lftp -c "
+            set cmd:fail-exit yes
+            set net:max-retries 3
+            set net:timeout 30
+            set sftp:connect-program 'ssh -a -x -o StrictHostKeyChecking=yes'
+            open --env-password -u '$SFTP_USER' sftp://$SFTP_HOST
+            mirror -R dist/assets www/assets
+            mirror -R dist www
+            mirror -R --delete dist/assets www/assets
+          "
+
+      - name: Check the live site
+        run: |
+          for host in igrisdev.fr www.igrisdev.fr; do
+            curl -fsS --retry 3 "https://$host/" | cmp - dist/index.html
+          done
