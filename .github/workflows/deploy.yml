@@ -54,5 +54,5 @@ jobs:
       - name: Check the live site
         run: |
           for host in igrisdev.fr www.igrisdev.fr; do
-            curl -fsS --retry 3 "https://$host/" | cmp - dist/index.html
+            curl -fsSL --retry 3 "https://$host/" | cmp - dist/index.html
           done
