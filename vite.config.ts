@@ -6,7 +6,12 @@ export default defineConfig({
   plugins: [react()],
   build: {
     rollupOptions: {
-      input: ['index.html', 'mentions-legales/index.html'],
+      input: [
+        'index.html',
+        'mentions-legales/index.html',
+        'monarque/conditions-utilisation/index.html',
+        'monarque/confidentialite/index.html',
+      ],
     },
   },
   server: {
