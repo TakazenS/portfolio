@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css" />
+    <title>Conditions d'utilisation | Monarque</title>
+    <script>
+      // Same rule as ThemeToggle: stored choice first, then the system preference.
+      const theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+    </script>
+  </head>
+  <body class="font-poppins min-h-screen bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text">
+    <main class="max-w-3xl mx-auto px-4 md:px-8 py-12 space-y-10 leading-relaxed">
+      <header class="space-y-6">
+        <h1 class="text-3xl md:text-4xl font-black tracking-tight">Conditions d'utilisation</h1>
+        <p>Bot Discord Monarque. Dernière mise à jour : 26 décembre 2026.</p>
+      </header>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Objet</h2>
+        <p>
+          Monarque est un bot Discord personnel, exploité à titre gratuit et non commercial par Loris MOINE. Il répond
+          aux messages à l'aide d'un modèle d'intelligence artificielle et repose sur le logiciel libre Hermes Agent.
+          Utiliser Monarque vaut acceptation des présentes conditions.
+        </p>
+        <p>Monarque n'est ni affilié à Discord ou à Nous Research, ni approuvé par eux.</p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Accès</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>
+            L'usage de Monarque est actuellement réservé à Loris MOINE. D'autres personnes pourront y être autorisées
+            individuellement ; les présentes conditions s'appliqueront alors à elles.
+          </li>
+          <li>
+            Vous devez avoir au moins 15 ans, ou l'âge minimum exigé par Discord et par la loi de votre pays s'il est
+            plus élevé.
+          </li>
+          <li>L'accès peut être refusé, limité ou retiré à tout moment, notamment en cas d'abus.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Règles d'utilisation</h2>
+        <p>
+          Vous devez respecter la loi, ainsi que les
+          <a href="https://discord.com/terms" target="_blank" rel="noopener noreferrer" class="text-primary-700 dark:text-primary-400 underline">conditions d'utilisation</a>
+          et la
+          <a href="https://discord.com/guidelines" target="_blank" rel="noopener noreferrer" class="text-primary-700 dark:text-primary-400 underline">charte de la communauté</a>
+          de Discord, qui prévalent sur les présentes conditions. Il est notamment interdit :
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>de demander ou de diffuser des contenus illicites, haineux, violents ou portant atteinte à autrui ;</li>
+          <li>d'envoyer des mots de passe, des données bancaires ou de santé, ou les données personnelles d'un tiers ;</li>
+          <li>de surcharger le bot, de contourner ses restrictions ou de tenter d'accéder au serveur qui l'héberge.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Réponses générées par IA</h2>
+        <p>
+          Les réponses sont produites automatiquement. Elles peuvent être fausses, incomplètes ou inadaptées :
+          vérifiez-les avant de vous y fier. Elles ne remplacent pas l'avis d'un professionnel, en particulier dans les
+          domaines médical, juridique ou financier.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Disponibilité et responsabilité</h2>
+        <p>
+          Monarque est fourni en l'état, sans garantie de disponibilité ni de résultat. Il peut être modifié,
+          interrompu ou arrêté sans préavis. Dans les limites permises par la loi, Loris MOINE n'est pas responsable
+          des dommages résultant de l'usage du bot ou de ses réponses.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Données personnelles</h2>
+        <p>
+          Le traitement de vos données est décrit dans la politique de confidentialité de Monarque, accessible depuis
+          le profil du bot sur Discord.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Modification et droit applicable</h2>
+        <p>
+          Ces conditions peuvent évoluer ; la date en haut de page indique la version en vigueur. Si vous n'acceptez
+          pas une modification, cessez d'utiliser le bot. Les présentes conditions sont soumises au droit français.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-bold">Contact</h2>
+        <p>Loris MOINE : moine.loris420@gmail.com</p>
+      </section>
+    </main>
+  </body>
+</html>

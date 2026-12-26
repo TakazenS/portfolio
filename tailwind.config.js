@@ -3,6 +3,7 @@ export default {
   content: [
     "./index.html",
     "./mentions-legales/index.html",
+    "./monarque/**/*.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   darkMode: 'class',
